@@ -4,8 +4,7 @@ An interactive Power BI dashboard developed to analyze digital advertising trend
 
 ### Dashboard Preview
 
-![Digital Advertising Dashboard](Screenshot%202026-12-07%20224520.png)
-
+![Digital Advertising Dashboard](<Screenshot 2026-12-07 224520.png>)
 ### Key Features
 - Advertising performance analysis.
 - Platform-wise campaign comparisons.
